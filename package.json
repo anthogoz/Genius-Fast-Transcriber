@@ -36,15 +36,15 @@
     "postinstall": "wxt prepare"
   },
   "dependencies": {
-    "@wxt-dev/i18n": "^0.2.6",
-    "vue": "^3.5.39",
-    "vue-i18n": "^11.4.6"
+    "@wxt-dev/i18n": "^0.2.7",
+    "vue": "^3.5.40",
+    "vue-i18n": "^11.4.8"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.2",
+    "@biomejs/biome": "^2.5.7",
     "@wxt-dev/module-vue": "^1.0.3",
     "typescript": "^6.0.3",
-    "vue-tsc": "^3.3.6",
-    "wxt": "^0.20.27"
+    "vue-tsc": "^3.3.9",
+    "wxt": "^0.21.3"
   }
 }
